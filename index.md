@@ -332,7 +332,7 @@ in schools. They emphasise accessible reporting mechanisms, school-level interve
 counselling, awareness among children and caregivers, and coordinated action by schools
 and other stakeholders.
 
-URL: https://ncpcr.gov.in/public/viewPdf/1714382687662f675fe278a_preventing-bullyingand-cyberbullying-guidelines-for-schools-2024.pdf
+URL: https://ncpcr.gov.in/public/viewPdf/1714382687662f675fe278a_preventing-bullying-and-cyberbullying-guidelines-for-schools-2024.pdf
 
 ## 10.  CYBER HARASSMENT
 
@@ -344,7 +344,7 @@ posting content targeting a person, or sending unsolicited threatening messages,
 that this causes or is likely to cause psychological, physical or financial harm.
 
 (April 2024) NCPCR Guidelines “Preventing Bullying and Cyberbullying: Guidelines for Schools”.
-Link: https://ncpcr.gov.in/public/viewPdf/1714382687662f675fe278a_preventing-bullying-andcyberbullying-guidelines-for-schools-2024.pdf
+Link: https://ncpcr.gov.in/public/viewPdf/1714382687662f675fe278a_preventing-bullying-and-cyberbullying-guidelines-for-schools-2024.pdf
 
 
 ## 11.  ONLINE PERSONATION
