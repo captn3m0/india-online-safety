@@ -743,7 +743,6 @@ communications:
    technically feasible;
 1. {:#p22-2-b} inform recipients when a message has come from another online communication
    service and, where feasible, name that service;
-364
 1. {:#p22-2-c} attach tamper-resistant data to content created or edited on the service, recording its
    origin and timing, and preserve that data; and
 1. {:#p22-2-d} not allow messages to be edited after a specified time limit.
