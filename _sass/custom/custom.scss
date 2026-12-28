@@ -62,3 +62,11 @@ li[id]:target {
   outline: 2px solid $purple-000;
   outline-offset: 2px;
 }
+
+.main-content #markdown-toc {
+  padding-left: 0;
+
+  > li::before {
+    content: none;
+  }
+}
