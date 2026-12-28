@@ -246,8 +246,6 @@ ecosystem, it is necessary to provide a holistic framework that recognises onlin
 behaviour or information that is distinct from behaviour or information that is not as yet
 found to be criminal.
 
-<!-- proposal:start id="p4-1" -->
-
 To this end, adopting a harm-based approach to regulation shall help create a responsive
 framework that accounts for harms that a user might suffer by way of their accessing the
 digital ecosystem.
@@ -259,8 +257,6 @@ effectively and allowing OSPs to crack down on harmful behaviour.
 In order to effectively prevent online harms in a changing context, we require a clear
 regulatory framework that defines harms, places well-defined obligations and provides
 effective and timely remedies.
-
-<!-- proposal:end -->
 
 Some of the newer forms of online harms that have been noted are listed in subsequent
 pages.
@@ -669,8 +665,14 @@ Accordingly, it is considered pertinent that every OSP need to :
 **Recommendation Services:**
 
 Recommendation services or algorithms decide what a citizen gets in the online world.
+
+<!-- proposal:start id="p21-2" -->
+
 This method of giving priority by using recommendation services and algorithms should be
 transparent, fair and non-addictive, and should not promote illegal activities.
+
+<!-- proposal:end -->
+
 Some OSPs have started publishing their recommendation service algorithms voluntarily;
 however, many OSPs design their algorithms to keep citizens hooked to their services.
 
@@ -682,24 +684,24 @@ other users to follow.
 
 <!-- definition:end -->
 
-<!-- proposal:start id="p21-2" -->
+<!-- proposal:start id="p21-3" -->
 
 It is imperative that every OSP, in respect of its recommendation
 services, should:
 
-1. {:#p21-2-a} not promote content that threatens India’s sovereignty and integrity, defence, security,
+1. {:#p21-3-a} not promote content that threatens India’s sovereignty and integrity, defence, security,
    friendly relations with foreign States or public order;
-1. {:#p21-2-b} not promote or boost unlawful content, such as content prohibited under criminal, IT
+1. {:#p21-3-b} not promote or boost unlawful content, such as content prohibited under criminal, IT
    or child protection laws;
-1. {:#p21-2-c} not encourage, normalise or glorify self-harm, suicide or other seriously harmful
+1. {:#p21-3-c} not encourage, normalise or glorify self-harm, suicide or other seriously harmful
    conduct;
-1. {:#p21-2-d} ensure that they do not cause harm to individuals;
-1. {:#p21-2-e} clearly label paid recommendations and disclose the amount received for them;
-1. {:#p21-2-f} prominently publish their computer source code and any significant change to it;
-1. {:#p21-2-g} let users opt in to or opt out of recommendations at any time;
-1. {:#p21-2-h} not design them to encourage compulsive or prolonged use, endless consumption of
+1. {:#p21-3-d} ensure that they do not cause harm to individuals;
+1. {:#p21-3-e} clearly label paid recommendations and disclose the amount received for them;
+1. {:#p21-3-f} prominently publish their computer source code and any significant change to it;
+1. {:#p21-3-g} let users opt in to or opt out of recommendations at any time;
+1. {:#p21-3-h} not design them to encourage compulsive or prolonged use, endless consumption of
    content, loss of attention or other harmful behaviour; and
-1. {:#p21-2-i} have them audited periodically by independent auditors, and publish the audit report.
+1. {:#p21-3-i} have them audited periodically by independent auditors, and publish the audit report.
 
 <!-- proposal:end -->
 
@@ -757,9 +759,13 @@ unlawful or harmful to users.
 Users are defrauded into believing that the online content is genuine and represents the true
 opinion of the person making such content.
 
+<!-- proposal:start id="p23-1" -->
+
 To ensure transparency, it is important that users are aware of the online content which is
 being monetised and for which the person publishing the online content has received
 consideration.
+
+<!-- proposal:end -->
 
 
 ## 24.VIRTUAL PRIVATE NETWORK SERVICE PROVIDERS
