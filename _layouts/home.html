@@ -1,0 +1,28 @@
+---
+layout: default
+---
+{%- assign html = content
+  | replace: '<!-- proposal:start id="', '<section class="callout-block proposal" aria-label="Proposal" id="'
+  | replace: '<!-- definition:start id="', '<section class="callout-block definition" aria-label="Proposed definition" id="'
+  | replace: '<!-- proposal:end -->', '</section>'
+  | replace: '<!-- definition:end -->', '</section>' -%}
+{%- assign blocks = html | split: '<section class="callout-block ' -%}
+{%- capture linked -%}
+{%- for block in blocks -%}
+  {%- if forloop.first -%}{{ block }}{%- continue -%}{%- endif -%}
+  {%- assign kind = block | split: '"' | first -%}
+  {%- assign id = block | split: ' id="' | slice: 1 | first | split: '"' | first -%}
+  {%- capture open %} id="{{ id }}" -->{% endcapture -%}
+  {%- capture label %} id="{{ id }}"><a class="copy-link block-label" href="#{{ id }}" title="Copy link">{% if kind == "proposal" %}Proposal{% else %}Proposed definition{% endif %}</a>{% endcapture -%}
+<section class="callout-block {{ block | replace_first: open, label }}
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign items = linked | split: '<li id="' -%}
+{%- for item in items -%}
+  {%- if forloop.first -%}{{ item }}{%- continue -%}{%- endif -%}
+  {%- assign id = item | split: '"' | first -%}
+  {%- capture open %}{{ id }}">{% endcapture -%}
+  {%- capture link %}{{ id }}"><a class="copy-link" href="#{{ id }}" title="Copy link" aria-label="Copy link to this point">#</a> {% endcapture -%}
+<li id="{{ item | replace_first: open, link }}
+{%- endfor -%}
+<script defer src="{{ '/assets/js/copy-link.js' | relative_url }}"></script>
